@@ -1,41 +1,39 @@
 # FPS Unlock - Drunken Goddess Reflux
 
-Simple one-click FPS unlock for **Drunken Goddess Reflux** (PUKEY GODDESS SHOT TRICK) on Steam.
+Simple one-click FPS limit for **Drunken Goddess Reflux** (PUKEY GODDESS SHOT TRICK) on Steam.
 
 ## Usage
 
-1. Launch the game once, then close it (to create config files).
+1. **Close the game** completely.
 2. Double-click **`FPS_Unlock_DrunkenGoddess.bat`**.
-3. Enter the maximum FPS you want (or `0` for unlimited).
-4. The window closes automatically after applying the settings.
+3. Enter the maximum FPS you want (`0` = unlimited).
+4. Optionally lock the config files as read-only (recommended if the game keeps resetting).
+5. The script applies the settings and waits for you to press Enter.
 
-The script will:
-- Find Steam and the game automatically
-- Create a backup of your configs
-- Set the FPS limit and disable VSync
-- Apply Unreal Engine settings
+## What it fixes
 
-## If the game resets the FPS limit
+- Removes any leftover `t.MaxFPS=0` (or other old FPS lines) that could override your limit.
+- Writes a clean single value in both `Engine.ini` and `GameUserSettings.ini`.
+- Finds the game correctly via Steam manifest (AppID 4150720).
+- Refuses to run while the game is open (the game rewrites configs on exit).
 
-Run the script again with the read-only option:
+## If the limit is still ignored
 
+Run again and answer **y** when asked to lock the files as read-only.
+
+You can also launch with:
 ```bat
 FPS_Unlock_DrunkenGoddess.bat -ReadOnly
 ```
 
 ## Verification
 
-- Enable the Steam FPS counter (Settings → In-Game → In-game FPS counter)
-- Move around in the bar to check
+Enable the Steam FPS counter and walk around in the bar.
 
 ## Undo
 
-Backups are stored in the game's config folder (`%LOCALAPPDATA%\ProjectName\Saved\Config\Windows\backup_fps_...`). Copy the `.ini` files back from the backup.
+A timestamped backup is created in the config folder. Copy the `.ini` files back from the `backup_fps_...` folder.
 
-## Notes
+---
 
-- Works with Unreal Engine 5.
-- Changes are stored in your user config files (AppData), so they persist across restarts.
-- After a major Steam update, just run the script again if needed.
-- If something runs too fast, set a reasonable cap (e.g. 120 or 144).
-
+Enjoy the smoother bar.
