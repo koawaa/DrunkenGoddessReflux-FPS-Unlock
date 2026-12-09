@@ -39,6 +39,3 @@ Backups are stored in the game's config folder (`%LOCALAPPDATA%\ProjectName\Save
 - After a major Steam update, just run the script again if needed.
 - If something runs too fast, set a reasonable cap (e.g. 120 or 144).
 
----
-
-Made to make the bar movement smoother. Enjoy the game!
