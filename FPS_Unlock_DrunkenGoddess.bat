@@ -15,7 +15,14 @@ $enc = New-Object System.Text.UTF8Encoding($false)
 # so a leftover "t.MaxFPS=0" can no longer override the limit you choose.
 $keys = 't\.MaxFPS|r\.VSync|rhi\.SyncInterval|FrameRateLimit|bUseVSync|bSmoothFrameRate|bUseFixedFrameRate|FixedFrameRate|MinSmoothedFrameRate|MaxSmoothedFrameRate|SmoothedFrameRateRange|MinDesiredFrameRate'
 
-function Finish([int]$code) { Write-Host ''; Read-Host 'Press Enter to close' | Out-Null; exit $code }
+function Finish([int]$code) {
+    Write-Host ''
+    Write-Host '============================================' -ForegroundColor Cyan
+    Write-Host '  Press ENTER to close this window' -ForegroundColor Cyan
+    Write-Host '============================================' -ForegroundColor Cyan
+    Read-Host | Out-Null
+    exit $code
+}
 
 function Get-IniLines([string]$path) {
     $list = New-Object System.Collections.ArrayList
