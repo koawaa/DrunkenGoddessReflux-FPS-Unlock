@@ -35,5 +35,3 @@ Enable the Steam FPS counter and walk around in the bar.
 A timestamped backup is created in the config folder. Copy the `.ini` files back from the `backup_fps_...` folder.
 
 ---
-
-Enjoy the smoother bar.
