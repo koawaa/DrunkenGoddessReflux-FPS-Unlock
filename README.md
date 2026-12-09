@@ -10,12 +10,6 @@ Simple one-click FPS limit for **Drunken Goddess Reflux** (PUKEY GODDESS SHOT TR
 4. Optionally lock the config files as read-only (recommended if the game keeps resetting).
 5. The script applies the settings and waits for you to press Enter.
 
-## What it fixes
-
-- Removes any leftover `t.MaxFPS=0` (or other old FPS lines) that could override your limit.
-- Writes a clean single value in both `Engine.ini` and `GameUserSettings.ini`.
-- Finds the game correctly via Steam manifest (AppID 4150720).
-- Refuses to run while the game is open (the game rewrites configs on exit).
 
 ## If the limit is still ignored
 
