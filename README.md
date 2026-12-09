@@ -1,41 +1,44 @@
 # FPS Unlock - Drunken Goddess Reflux
 
-Débloqueur de FPS simple pour **Drunken Goddess Reflux** (PUKEY GODDESS SHOT TRICK) sur Steam.
+Simple one-click FPS unlock for **Drunken Goddess Reflux** (PUKEY GODDESS SHOT TRICK) on Steam.
 
-## Utilisation (1 clic)
+## Usage
 
-1. **Lance le jeu une fois** puis quitte-le (pour créer les fichiers de config).
-2. Double-clique sur **`FPS_Unlock_DrunkenGoddess.bat`**.
-3. C’est tout. Le script :
-   - Trouve Steam et le jeu automatiquement
-   - Fait un backup des configs
-   - Met `FrameRateLimit=0` et désactive le VSync
-   - Ajoute les réglages Unreal Engine pour uncaper le framerate
+1. Launch the game once, then close it (to create config files).
+2. Double-click **`FPS_Unlock_DrunkenGoddess.bat`**.
+3. Enter the maximum FPS you want (or `0` for unlimited).
+4. The window closes automatically after applying the settings.
 
-## Si le jeu remet 60 FPS
+The script will:
+- Find Steam and the game automatically
+- Create a backup of your configs
+- Set the FPS limit and disable VSync
+- Apply Unreal Engine settings
 
-Relance le script avec l’option lecture seule :
+## If the game resets the FPS limit
+
+Run the script again with the read-only option:
 
 ```bat
 FPS_Unlock_DrunkenGoddess.bat -ReadOnly
 ```
 
-## Vérification
+## Verification
 
-- Active le compteur FPS dans Steam (Paramètres → En jeu → Compteur d’images par seconde)
-- Déplace-toi dans le bar pour voir la différence
+- Enable the Steam FPS counter (Settings → In-Game → In-game FPS counter)
+- Move around in the bar to check
 
-## Annuler
+## Undo
 
-Les backups sont dans le dossier de config du jeu (`%LOCALAPPDATA%\NomDuProjet\Saved\Config\Windows\backup_fps_...`). Recopie les fichiers `.ini` depuis le backup.
+Backups are stored in the game's config folder (`%LOCALAPPDATA%\ProjectName\Saved\Config\Windows\backup_fps_...`). Copy the `.ini` files back from the backup.
 
 ## Notes
 
-- Fonctionne avec Unreal Engine 5.
-- Les modifications sont dans tes fichiers utilisateur (AppData), donc elles persistent aux redémarrages.
-- Après une grosse mise à jour Steam, relance simplement le script si besoin.
-- Si quelque chose tourne trop vite, limite à 120/144 FPS via le panneau NVIDIA.
+- Works with Unreal Engine 5.
+- Changes are stored in your user config files (AppData), so they persist across restarts.
+- After a major Steam update, just run the script again if needed.
+- If something runs too fast, set a reasonable cap (e.g. 120 or 144).
 
 ---
 
-Créé pour rendre le bar plus fluide. Profite bien du jeu !
+Made to make the bar movement smoother. Enjoy the game!
